@@ -1,3 +1,5 @@
 This is the hierarchy page.
 
-[🔗](home.md) [[home]]
+[home]: home
+[≫home]: home.md
+[🔗][≫home] [[home]]
