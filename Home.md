@@ -6,6 +6,7 @@ This is the MAIN landing page.
 
 [home]: <home.md>
 [hierarchy.home]: <hierarchy.home.md>
+
 | Path | vscode | gitlab & github | Combined
 | ---  | ---    | ---             | ---
 | home | [home](home.md) | [home](home) | [[home]] 
